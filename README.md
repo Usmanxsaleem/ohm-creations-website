@@ -1,6 +1,6 @@
-# OHM Creations: Portfolio Website
+# OMH Creations: Portfolio Website
 
-The portfolio and services website for **OHM Creations**, a creative studio offering website design, digital marketing, SEO, 2D art, 3D art, animation and VTuber model avatars.
+The portfolio and services website for **OMH Creations**, a creative studio offering website design, digital marketing, SEO, 2D art, 3D art, animation and VTuber model avatars.
 
 Plain HTML, CSS and JavaScript. No build step and no dependencies.
 
@@ -25,7 +25,7 @@ assets/gallery/     portfolio images (from Behance)
 
 ## Contact form
 
-Right now the form opens the visitor's email app addressed to ohmcreations9@gmail.com. To receive messages directly instead, create a free form at https://formspree.io and replace `YOUR_FORM_ID` in the form `action`.
+Right now the form opens the visitor's email app addressed to omhcreationss@gmail.com. To receive messages directly instead, create a free form at https://formspree.io and replace `YOUR_FORM_ID` in the form `action`.
 
 ## Adding portfolio pieces
 

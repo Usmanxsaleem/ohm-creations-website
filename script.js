@@ -154,7 +154,7 @@
       const d = Object.fromEntries(new FormData(form));
       const subject = `Project enquiry: ${d.service} (${d.name})`;
       const body = `Name: ${d.name}\nEmail: ${d.email}\nService: ${d.service}\nBudget: ${d.budget || "Not sure yet"}\n\n${d.message}`;
-      window.location.href = `mailto:ohmcreations9@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:omhcreationss@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       status.className = "form__status ok";
       status.textContent = "Opening your email app. Just press send. You can also reach us on Discord or Instagram.";
       return;
